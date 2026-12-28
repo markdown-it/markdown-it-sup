@@ -45,3 +45,21 @@
 .
 <p><strong><sup>foo</sup> bar</strong></p>
 .
+
+.
+foo^*^
+.
+<p>foo^*^</p>
+.
+
+.
+foo^a^
+.
+<p>foo<sup>a</sup></p>
+.
+
+.
+^*^
+.
+<p><sup>*</sup></p>
+.

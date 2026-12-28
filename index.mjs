@@ -9,7 +9,8 @@ function superscript (state, silent) {
 
   if (state.src.charCodeAt(start) !== 0x5E/* ^ */) { return false }
   if (silent) { return false } // don't run any pairs in validation mode
-  if (start + 2 >= max) { return false }
+  if (start + 2 >= max || state.src[start + 1] === '^') { return false }
+  if (!state.scanDelims(start, true).can_open) { return false }
 
   state.pos = start + 1
   let found = false
